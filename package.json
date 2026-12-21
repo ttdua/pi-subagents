@@ -20,6 +20,7 @@
     "docs/architecture/*.md",
     "docs/decisions",
     "CHANGELOG.md",
+    "UPSTREAM_CHANGELOG.md",
     "NOTICE.md",
     "UPSTREAM.md"
   ],
