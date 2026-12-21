@@ -14,7 +14,7 @@ Behavior changes go through OpenSpec (`openspec/changes/<name>/`), and every edi
 `test/release.test.ts` keeps the version, the changelog and the README install command in step; `bun run test` fails when they drift.
 
 1. Bump `version` in `package.json` (semver; this fork restarted at `0.1.0`).
-2. Add a `## [<version>](https://github.com/ttdua/pi-subagents/releases/tag/v<version>) (<date>)` entry at the top of `CHANGELOG.md`, above the upstream history heading.
+2. Add a `## [<version>](https://github.com/ttdua/pi-subagents/releases/tag/v<version>) (<date>)` entry at the top of `CHANGELOG.md`. Upstream history lives in `UPSTREAM_CHANGELOG.md`; never add `## [x.y.z]` entries above the fork's version there to `CHANGELOG.md`, because pi shows every newer entry on startup.
 3. Update the install command in `README.md` to `pi install git:github.com/ttdua/pi-subagents@v<version>`.
 4. Run the checks above, then merge the release commit to `main`.
 5. Tag the merged commit and push the tag:
